@@ -1,0 +1,21 @@
+> yarn dev
+
+[31m✘ [41;31m[[41;97mERROR[41;31m][0m [1mCould not resolve "@design-system/react-hooks-button"[0m
+
+    src/Button.tsx:7:26:
+[37m      7 │ import { useButton } from [32m"@design-system/react-hooks-button"[37m;
+        ╵                           [32m~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+  You can mark the path "@design-system/react-hooks-button" as external to exclude it from
+  the bundle, which will remove this error.
+
+[31m✘ [41;31m[[41;97mERROR[41;31m][0m [1mCould not resolve "@design-system/react-hooks-button"[0m
+
+    src/Button.tsx:7:26:
+[37m      7 │ import { useButton } from [32m"@design-system/react-hooks-button"[37m;
+        ╵                           [32m~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+  You can mark the path "@design-system/react-hooks-button" as external to exclude it from
+  the bundle, which will remove this error.
+
+Build failed

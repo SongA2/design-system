@@ -1,0 +1,92 @@
+> yarn dev
+
+[31m✘ [41;31m[[41;97mERROR[41;31m][0m [1mExpected ":" in JSON but found "}"[0m
+
+    ../../../../tsconfig.base.json:11:4:
+[37m      11 │     [32m}[37m
+         │     [32m^[37m
+         ╵     [32m:[0m
+
+[31m✘ [41;31m[[41;97mERROR[41;31m][0m [1mExpected ":" in JSON but found "}"[0m
+
+    ../../../../tsconfig.base.json:11:4:
+[37m      11 │     [32m}[37m
+         │     [32m^[37m
+         ╵     [32m:[0m
+
+[31m✘ [41;31m[[41;97mERROR[41;31m][0m [1mExpected ":" in JSON but found "}"[0m
+
+    ../../../../tsconfig.base.json:11:4:
+[37m      11 │     [32m}[37m
+         │     [32m^[37m
+         ╵     [32m:[0m
+
+[31m✘ [41;31m[[41;97mERROR[41;31m][0m [1mExpected ":" in JSON but found "}"[0m
+
+    ../../../../tsconfig.base.json:11:4:
+[37m      11 │     [32m}[37m
+         │     [32m^[37m
+         ╵     [32m:[0m
+
+[31m✘ [41;31m[[41;97mERROR[41;31m][0m [1mExpected ":" in JSON but found "}"[0m
+
+    ../../../../tsconfig.base.json:11:4:
+[37m      11 │     [32m}[37m
+         │     [32m^[37m
+         ╵     [32m:[0m
+
+[31m✘ [41;31m[[41;97mERROR[41;31m][0m [1mExpected ":" in JSON but found "}"[0m
+
+    ../../../../tsconfig.base.json:11:4:
+[37m      11 │     [32m}[37m
+         │     [32m^[37m
+         ╵     [32m:[0m
+
+[31m✘ [41;31m[[41;97mERROR[41;31m][0m [1m[35m[plugin vanilla-extract][0m [1mBuild failed with 2 errors:
+../../../../tsconfig.base.json:11:4: ERROR: Expected ":" in JSON but found "}"
+../../../../tsconfig.base.json:11:4: ERROR: Expected ":" in JSON but found "}"[0m
+
+    src/Button.tsx:5:112:
+[37m      5 │ ...hoverColorVariant, spanStyle, spinnerStyle } from [32m"./style.css"[37m;
+        ╵                                                      [32m~~~~~~~~~~~~~[0m
+
+  This error came from the "onLoad" callback registered here:
+
+    ../../../../node_modules/@vanilla-extract/esbuild-plugin/dist/vanilla-extract-esbuild-plugin.cjs.dev.js:55:12:
+[37m      55 │       build.[32monLoad[37m({
+         ╵             [32m~~~~~~[0m
+
+    at setup (/Users/isong-a/Desktop/I/design-system/node_modules/@vanilla-extract/esbuild-plugin/dist/vanilla-extract-esbuild-plugin.cjs.dev.js:55:13)
+    at handlePlugins (/Users/isong-a/Desktop/I/design-system/node_modules/esbuild/lib/main.js:1287:21)
+    at buildOrServeImpl (/Users/isong-a/Desktop/I/design-system/node_modules/esbuild/lib/main.js:974:5)
+    at Object.buildOrServe (/Users/isong-a/Desktop/I/design-system/node_modules/esbuild/lib/main.js:780:5)
+    at /Users/isong-a/Desktop/I/design-system/node_modules/esbuild/lib/main.js:2132:17
+    at new Promise (<anonymous>)
+    at Object.build (/Users/isong-a/Desktop/I/design-system/node_modules/esbuild/lib/main.js:2131:14)
+    at build (/Users/isong-a/Desktop/I/design-system/node_modules/esbuild/lib/main.js:1978:51)
+    at run (/Users/isong-a/Desktop/I/design-system/packages/esbuild-config/index.js:35:5)
+
+[31m✘ [41;31m[[41;97mERROR[41;31m][0m [1m[35m[plugin vanilla-extract][0m [1mBuild failed with 2 errors:
+../../../../tsconfig.base.json:11:4: ERROR: Expected ":" in JSON but found "}"
+../../../../tsconfig.base.json:11:4: ERROR: Expected ":" in JSON but found "}"[0m
+
+    src/Button.tsx:5:112:
+[37m      5 │ ...hoverColorVariant, spanStyle, spinnerStyle } from [32m"./style.css"[37m;
+        ╵                                                      [32m~~~~~~~~~~~~~[0m
+
+  This error came from the "onLoad" callback registered here:
+
+    ../../../../node_modules/@vanilla-extract/esbuild-plugin/dist/vanilla-extract-esbuild-plugin.cjs.dev.js:55:12:
+[37m      55 │       build.[32monLoad[37m({
+         ╵             [32m~~~~~~[0m
+
+    at setup (/Users/isong-a/Desktop/I/design-system/node_modules/@vanilla-extract/esbuild-plugin/dist/vanilla-extract-esbuild-plugin.cjs.dev.js:55:13)
+    at handlePlugins (/Users/isong-a/Desktop/I/design-system/node_modules/esbuild/lib/main.js:1287:21)
+    at buildOrServeImpl (/Users/isong-a/Desktop/I/design-system/node_modules/esbuild/lib/main.js:974:5)
+    at Object.buildOrServe (/Users/isong-a/Desktop/I/design-system/node_modules/esbuild/lib/main.js:780:5)
+    at /Users/isong-a/Desktop/I/design-system/node_modules/esbuild/lib/main.js:2132:17
+    at new Promise (<anonymous>)
+    at Object.build (/Users/isong-a/Desktop/I/design-system/node_modules/esbuild/lib/main.js:2131:14)
+    at build (/Users/isong-a/Desktop/I/design-system/node_modules/esbuild/lib/main.js:1978:51)
+    at run (/Users/isong-a/Desktop/I/design-system/packages/esbuild-config/index.js:31:5)
+

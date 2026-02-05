@@ -1,0 +1,722 @@
+{
+  "version": "6.0",
+  "nxVersion": "22.3.3",
+  "pathMappings": {},
+  "nxJsonPlugins": [],
+  "pluginsConfig": {
+    "@nx/js": {
+      "analyzeSourceFiles": false
+    }
+  },
+  "fileMap": {
+    "projectFileMap": {
+      "@design-system/react-hooks-toggle": [
+        {
+          "file": "packages/react/hooks/toggle/build.js",
+          "hash": "10275276881353960527"
+        },
+        {
+          "file": "packages/react/hooks/toggle/package.json",
+          "hash": "8737325201052055462",
+          "deps": [
+            "npm:react",
+            "@design-system/esbuild-config",
+            "npm:@types/react",
+            "npm:@types/react-dom",
+            "npm:react-dom",
+            "npm:typescript",
+            "npm:clsx"
+          ]
+        },
+        {
+          "file": "packages/react/hooks/toggle/src/index.ts",
+          "hash": "13190166400749655539"
+        },
+        {
+          "file": "packages/react/hooks/toggle/src/types.ts",
+          "hash": "13506818791100800794"
+        },
+        {
+          "file": "packages/react/hooks/toggle/src/useToggle.ts",
+          "hash": "9256311866014801661"
+        },
+        {
+          "file": "packages/react/hooks/toggle/tsconfig.json",
+          "hash": "10344179325425879767"
+        }
+      ],
+      "@design-system/themes": [
+        {
+          "file": "packages/themes/build.js",
+          "hash": "15212010695771179012"
+        },
+        {
+          "file": "packages/themes/package.json",
+          "hash": "3338306602614702410",
+          "deps": [
+            "@design-system/esbuild-config",
+            "npm:typescript"
+          ]
+        },
+        {
+          "file": "packages/themes/scripts/build-css-module.js",
+          "hash": "8362954605833265028"
+        },
+        {
+          "file": "packages/themes/src/classes/index.ts",
+          "hash": "8328538807819147058"
+        },
+        {
+          "file": "packages/themes/src/classes/typography.ts",
+          "hash": "9322460245457577087"
+        },
+        {
+          "file": "packages/themes/src/index.ts",
+          "hash": "10151079580372249395"
+        },
+        {
+          "file": "packages/themes/src/variables/box.ts",
+          "hash": "13812275240281025459"
+        },
+        {
+          "file": "packages/themes/src/variables/colors/index.ts",
+          "hash": "18210980628912623137"
+        },
+        {
+          "file": "packages/themes/src/variables/colors/scale.ts",
+          "hash": "12790816549739475990"
+        },
+        {
+          "file": "packages/themes/src/variables/colors/static/dark.ts",
+          "hash": "8879695469343073307"
+        },
+        {
+          "file": "packages/themes/src/variables/colors/static/index.ts",
+          "hash": "14248548421046296756"
+        },
+        {
+          "file": "packages/themes/src/variables/colors/static/light.ts",
+          "hash": "11195693320091976516"
+        },
+        {
+          "file": "packages/themes/src/variables/index.ts",
+          "hash": "3906210158627771294"
+        },
+        {
+          "file": "packages/themes/src/variables/typography.ts",
+          "hash": "10284655138884794451"
+        },
+        {
+          "file": "packages/themes/tsconfig.json",
+          "hash": "5621659996916026131"
+        }
+      ],
+      "@design-system/react-hooks-button": [
+        {
+          "file": "packages/react/hooks/button/build.js",
+          "hash": "15212010695771179012"
+        },
+        {
+          "file": "packages/react/hooks/button/package.json",
+          "hash": "4396810813104716922",
+          "deps": [
+            "npm:react",
+            "@design-system/esbuild-config",
+            "npm:@types/react",
+            "npm:@types/react-dom",
+            "npm:react-dom",
+            "npm:typescript",
+            "@design-system/react-hooks-toggle",
+            "npm:clsx"
+          ]
+        },
+        {
+          "file": "packages/react/hooks/button/src/index.ts",
+          "hash": "5570295107885821205"
+        },
+        {
+          "file": "packages/react/hooks/button/src/types.ts",
+          "hash": "5143273703171501604"
+        },
+        {
+          "file": "packages/react/hooks/button/src/useButton.tsx",
+          "hash": "10793668046002208847"
+        },
+        {
+          "file": "packages/react/hooks/button/src/useToggleButton.tsx",
+          "hash": "9975628828114149846"
+        },
+        {
+          "file": "packages/react/hooks/button/tsconfig.json",
+          "hash": "4206947302047740207"
+        }
+      ],
+      "@design-system/react-components-toast": [
+        {
+          "file": "packages/react/components/toast/build.js",
+          "hash": "9133191692907580467"
+        },
+        {
+          "file": "packages/react/components/toast/package.json",
+          "hash": "6509431680854396817",
+          "deps": [
+            "@design-system/themes",
+            "npm:react",
+            "@design-system/esbuild-config",
+            "npm:@types/react",
+            "npm:@types/react-dom",
+            "npm:@vanilla-extract/css",
+            "npm:@vanilla-extract/dynamic",
+            "npm:@vanilla-extract/esbuild-plugin",
+            "npm:@vanilla-extract/recipes",
+            "npm:@vanilla-extract/sprinkles",
+            "npm:react-dom",
+            "npm:typescript",
+            "npm:clsx"
+          ]
+        },
+        {
+          "file": "packages/react/components/toast/src/Toast.tsx",
+          "hash": "13028516293091213668"
+        },
+        {
+          "file": "packages/react/components/toast/src/ToastContainer.tsx",
+          "hash": "9826054570025257981"
+        },
+        {
+          "file": "packages/react/components/toast/src/ToastContext.ts",
+          "hash": "9270763309637948669"
+        },
+        {
+          "file": "packages/react/components/toast/src/ToastProvider.tsx",
+          "hash": "11866863770153648614"
+        },
+        {
+          "file": "packages/react/components/toast/src/index.ts",
+          "hash": "16006242560547764072"
+        },
+        {
+          "file": "packages/react/components/toast/src/style.css.ts",
+          "hash": "6635257620073265189"
+        },
+        {
+          "file": "packages/react/components/toast/src/types.ts",
+          "hash": "18225370279389841555"
+        },
+        {
+          "file": "packages/react/components/toast/tsconfig.json",
+          "hash": "4131063595868467363"
+        }
+      ],
+      "@design-system/react-components-button": [
+        {
+          "file": "packages/react/components/button/build.js",
+          "hash": "9133191692907580467"
+        },
+        {
+          "file": "packages/react/components/button/package.json",
+          "hash": "13611692451189375603",
+          "deps": [
+            "@design-system/themes",
+            "npm:react",
+            "@design-system/esbuild-config",
+            "npm:@types/react",
+            "npm:@types/react-dom",
+            "npm:@vanilla-extract/css",
+            "npm:@vanilla-extract/dynamic",
+            "npm:@vanilla-extract/esbuild-plugin",
+            "npm:@vanilla-extract/recipes",
+            "npm:@vanilla-extract/sprinkles",
+            "npm:react-dom",
+            "npm:typescript",
+            "@design-system/react-hooks-button",
+            "npm:clsx"
+          ]
+        },
+        {
+          "file": "packages/react/components/button/src/Button.tsx",
+          "hash": "3954989748010133706"
+        },
+        {
+          "file": "packages/react/components/button/src/index.ts",
+          "hash": "81485591674389821"
+        },
+        {
+          "file": "packages/react/components/button/src/style.css.ts",
+          "hash": "3905527175579200506"
+        },
+        {
+          "file": "packages/react/components/button/src/types.ts",
+          "hash": "10127444655714315914"
+        },
+        {
+          "file": "packages/react/components/button/tsconfig.json",
+          "hash": "4131063595868467363"
+        }
+      ],
+      "@design-system/react-components-accordion": [
+        {
+          "file": "packages/react/components/accordion/build.js",
+          "hash": "9133191692907580467"
+        },
+        {
+          "file": "packages/react/components/accordion/package.json",
+          "hash": "5294991410971963006",
+          "deps": [
+            "@design-system/themes",
+            "npm:react",
+            "@design-system/esbuild-config",
+            "npm:@types/react",
+            "npm:@types/react-dom",
+            "npm:@vanilla-extract/css",
+            "npm:@vanilla-extract/dynamic",
+            "npm:@vanilla-extract/esbuild-plugin",
+            "npm:@vanilla-extract/recipes",
+            "npm:@vanilla-extract/sprinkles",
+            "npm:react-dom",
+            "npm:typescript",
+            "@design-system/react-hooks-button",
+            "npm:clsx"
+          ]
+        },
+        {
+          "file": "packages/react/components/accordion/src/Accordion.tsx",
+          "hash": "10555604136732184796"
+        },
+        {
+          "file": "packages/react/components/accordion/src/AccordionButton.tsx",
+          "hash": "17370625678722484297"
+        },
+        {
+          "file": "packages/react/components/accordion/src/AccordionContext.tsx",
+          "hash": "8711808315873596891"
+        },
+        {
+          "file": "packages/react/components/accordion/src/AccordionItem.tsx",
+          "hash": "9019158951175880146"
+        },
+        {
+          "file": "packages/react/components/accordion/src/AccordionPanel.tsx",
+          "hash": "14813840841548127368"
+        },
+        {
+          "file": "packages/react/components/accordion/src/index.ts",
+          "hash": "3856024537952086416"
+        },
+        {
+          "file": "packages/react/components/accordion/src/style.css.ts",
+          "hash": "14784167145716562489"
+        },
+        {
+          "file": "packages/react/components/accordion/src/types.ts",
+          "hash": "2645634123215944653"
+        },
+        {
+          "file": "packages/react/components/accordion/tsconfig.json",
+          "hash": "4131063595868467363"
+        }
+      ],
+      "@design-system/esbuild-config": [
+        {
+          "file": "packages/esbuild-config/README.md",
+          "hash": "6886952344311067916"
+        },
+        {
+          "file": "packages/esbuild-config/index.js",
+          "hash": "2789728533718397977"
+        },
+        {
+          "file": "packages/esbuild-config/package.json",
+          "hash": "15030962162041752869",
+          "deps": [
+            "npm:esbuild"
+          ]
+        }
+      ],
+      "@design-system/react-hooks-input": [
+        {
+          "file": "packages/react/hooks/input/build.js",
+          "hash": "15212010695771179012"
+        },
+        {
+          "file": "packages/react/hooks/input/package.json",
+          "hash": "1317504500506320480",
+          "deps": [
+            "npm:react",
+            "@design-system/esbuild-config",
+            "npm:@types/react",
+            "npm:@types/react-dom",
+            "npm:react-dom",
+            "npm:typescript",
+            "npm:clsx"
+          ]
+        },
+        {
+          "file": "packages/react/hooks/input/src/index.ts",
+          "hash": "392660614214653859"
+        },
+        {
+          "file": "packages/react/hooks/input/src/types.ts",
+          "hash": "5837792216572137562"
+        },
+        {
+          "file": "packages/react/hooks/input/src/useInput.ts",
+          "hash": "6473059310859865638"
+        },
+        {
+          "file": "packages/react/hooks/input/tsconfig.json",
+          "hash": "4206947302047740207"
+        }
+      ],
+      "@design-system/storybook": [
+        {
+          "file": "services/storybook/.storybook/main.js",
+          "hash": "9937160599047064594"
+        },
+        {
+          "file": "services/storybook/.storybook/preview.js",
+          "hash": "10232914626710284937"
+        },
+        {
+          "file": "services/storybook/.storybook/style.css",
+          "hash": "8543268908178615847"
+        },
+        {
+          "file": "services/storybook/README.md",
+          "hash": "2624393197388313932"
+        },
+        {
+          "file": "services/storybook/package.json",
+          "hash": "6402083106567489395",
+          "deps": [
+            "npm:@chromatic-com/storybook",
+            "@design-system/react-components-button",
+            "@design-system/react-components-layout",
+            "@design-system/themes",
+            "npm:@storybook/addon-a11y",
+            "npm:@storybook/addon-docs",
+            "npm:@storybook/addon-onboarding",
+            "npm:@storybook/addon-vitest",
+            "npm:@storybook/react-vite",
+            "npm:@vitest/browser-playwright",
+            "npm:@vitest/coverage-v8",
+            "npm:playwright",
+            "npm:prop-types",
+            "npm:storybook",
+            "npm:vite",
+            "npm:vitest",
+            "@design-system/react-components-accordion",
+            "@design-system/react-components-input",
+            "@design-system/react-components-toast",
+            "@design-system/react-hooks-button"
+          ]
+        },
+        {
+          "file": "services/storybook/stories/ReactComponents/Accordion/Accordion.stories.tsx",
+          "hash": "6428153405834497346"
+        },
+        {
+          "file": "services/storybook/stories/ReactComponents/Button/Button.stories.tsx",
+          "hash": "9042588482742192107"
+        },
+        {
+          "file": "services/storybook/stories/ReactComponents/Input/Input.stories.tsx",
+          "hash": "17123464404649159189"
+        },
+        {
+          "file": "services/storybook/stories/ReactComponents/Layout/Box.stories.tsx",
+          "hash": "13689637331547006255"
+        },
+        {
+          "file": "services/storybook/stories/ReactComponents/Layout/Flex.stories.tsx",
+          "hash": "14747249869072809017"
+        },
+        {
+          "file": "services/storybook/stories/ReactComponents/Layout/List.stories.tsx",
+          "hash": "12147088959977525144"
+        },
+        {
+          "file": "services/storybook/stories/ReactComponents/Layout/Text.stories.tsx",
+          "hash": "13985540692643061976"
+        },
+        {
+          "file": "services/storybook/stories/ReactComponents/Toast/Toast.stories.tsx",
+          "hash": "2898417286283355871"
+        }
+      ],
+      "@design-system/react-components-layout": [
+        {
+          "file": "packages/react/components/layout/build.js",
+          "hash": "9133191692907580467"
+        },
+        {
+          "file": "packages/react/components/layout/package.json",
+          "hash": "18284490377405071064",
+          "deps": [
+            "@design-system/themes",
+            "npm:react",
+            "@design-system/esbuild-config",
+            "npm:@types/react",
+            "npm:@types/react-dom",
+            "npm:@vanilla-extract/css",
+            "npm:@vanilla-extract/esbuild-plugin",
+            "npm:@vanilla-extract/recipes",
+            "npm:@vanilla-extract/sprinkles",
+            "npm:react-dom",
+            "npm:typescript",
+            "npm:clsx"
+          ]
+        },
+        {
+          "file": "packages/react/components/layout/src/core/style.css.ts",
+          "hash": "15964322403313594512"
+        },
+        {
+          "file": "packages/react/components/layout/src/core/types.ts",
+          "hash": "1417297194550681380"
+        },
+        {
+          "file": "packages/react/components/layout/src/index.ts",
+          "hash": "15020063461838141797"
+        },
+        {
+          "file": "packages/react/components/layout/src/layout/Box.tsx",
+          "hash": "14510484508957427172"
+        },
+        {
+          "file": "packages/react/components/layout/src/layout/Flex.tsx",
+          "hash": "7555789811859290548"
+        },
+        {
+          "file": "packages/react/components/layout/src/layout/Grid.tsx",
+          "hash": "10984895077272022521"
+        },
+        {
+          "file": "packages/react/components/layout/src/layout/GridItem.tsx",
+          "hash": "6822603756894142492"
+        },
+        {
+          "file": "packages/react/components/layout/src/layout/List.tsx",
+          "hash": "7400170531106198497"
+        },
+        {
+          "file": "packages/react/components/layout/src/layout/ListItem.tsx",
+          "hash": "12257277533975077606"
+        },
+        {
+          "file": "packages/react/components/layout/src/layout/OrderedList.tsx",
+          "hash": "2296103492036396034"
+        },
+        {
+          "file": "packages/react/components/layout/src/layout/UnOrderedList.tsx",
+          "hash": "3633507637828918534"
+        },
+        {
+          "file": "packages/react/components/layout/src/layout/index.ts",
+          "hash": "10756415507522983592"
+        },
+        {
+          "file": "packages/react/components/layout/src/layout/types.ts",
+          "hash": "3021517352887942413"
+        },
+        {
+          "file": "packages/react/components/layout/src/typography/Heading.tsx",
+          "hash": "10667227826069498545"
+        },
+        {
+          "file": "packages/react/components/layout/src/typography/Text.tsx",
+          "hash": "18351246671060351988"
+        },
+        {
+          "file": "packages/react/components/layout/src/typography/index.ts",
+          "hash": "11555720436023611319"
+        },
+        {
+          "file": "packages/react/components/layout/src/typography/style.css.ts",
+          "hash": "8668654645592313153"
+        },
+        {
+          "file": "packages/react/components/layout/src/typography/types.ts",
+          "hash": "8752139470123929044"
+        },
+        {
+          "file": "packages/react/components/layout/src/utils/properties.ts",
+          "hash": "5471943721206345083"
+        },
+        {
+          "file": "packages/react/components/layout/tsconfig.json",
+          "hash": "4131063595868467363"
+        }
+      ],
+      "@design-system/react-components-input": [
+        {
+          "file": "packages/react/components/input/build.js",
+          "hash": "9133191692907580467"
+        },
+        {
+          "file": "packages/react/components/input/package.json",
+          "hash": "6897060094555619879",
+          "deps": [
+            "@design-system/themes",
+            "npm:react",
+            "@design-system/esbuild-config",
+            "npm:@types/react",
+            "npm:@types/react-dom",
+            "npm:@vanilla-extract/css",
+            "npm:@vanilla-extract/dynamic",
+            "npm:@vanilla-extract/esbuild-plugin",
+            "npm:@vanilla-extract/recipes",
+            "npm:@vanilla-extract/sprinkles",
+            "npm:react-dom",
+            "npm:typescript",
+            "@design-system/react-hooks-input",
+            "npm:clsx"
+          ]
+        },
+        {
+          "file": "packages/react/components/input/src/Input.tsx",
+          "hash": "4639125502509702842"
+        },
+        {
+          "file": "packages/react/components/input/src/InputGroup.tsx",
+          "hash": "16946563123732025555"
+        },
+        {
+          "file": "packages/react/components/input/src/InputLeftAddon.tsx",
+          "hash": "6201869890815696368"
+        },
+        {
+          "file": "packages/react/components/input/src/index.ts",
+          "hash": "8958768410149365879"
+        },
+        {
+          "file": "packages/react/components/input/src/style.css.ts",
+          "hash": "3517498738907907860"
+        },
+        {
+          "file": "packages/react/components/input/src/types.ts",
+          "hash": "18180392607203024730"
+        },
+        {
+          "file": "packages/react/components/input/tsconfig.json",
+          "hash": "4131063595868467363"
+        }
+      ]
+    },
+    "nonProjectFiles": [
+      {
+        "file": ".eslintrc.js",
+        "hash": "7307395377797753530"
+      },
+      {
+        "file": ".gitignore",
+        "hash": "14109320448866009924"
+      },
+      {
+        "file": ".prettierrc",
+        "hash": "2052412003981761678"
+      },
+      {
+        "file": ".vscode/extensions.json",
+        "hash": "10535867006991962306"
+      },
+      {
+        "file": ".vscode/settings.json",
+        "hash": "5087523295087416073"
+      },
+      {
+        "file": ".yarn/releases/yarn-4.12.0.cjs",
+        "hash": "2061775265746886204"
+      },
+      {
+        "file": ".yarn/sdks/eslint/bin/eslint.js",
+        "hash": "14872269478262836979"
+      },
+      {
+        "file": ".yarn/sdks/eslint/lib/api.js",
+        "hash": "11935524110648288742"
+      },
+      {
+        "file": ".yarn/sdks/eslint/lib/unsupported-api.js",
+        "hash": "10989494384090494064"
+      },
+      {
+        "file": ".yarn/sdks/eslint/package.json",
+        "hash": "979153938861060082"
+      },
+      {
+        "file": ".yarn/sdks/integrations.yml",
+        "hash": "5703335058684100671"
+      },
+      {
+        "file": ".yarn/sdks/prettier/bin/prettier.cjs",
+        "hash": "1386140985451125376"
+      },
+      {
+        "file": ".yarn/sdks/prettier/index.cjs",
+        "hash": "3393616046143878484"
+      },
+      {
+        "file": ".yarn/sdks/prettier/package.json",
+        "hash": "7096473463722977115"
+      },
+      {
+        "file": ".yarn/sdks/typescript/bin/tsc",
+        "hash": "13885846455737793067"
+      },
+      {
+        "file": ".yarn/sdks/typescript/bin/tsserver",
+        "hash": "6819096246728401411"
+      },
+      {
+        "file": ".yarn/sdks/typescript/lib/tsc.js",
+        "hash": "2839614163630542371"
+      },
+      {
+        "file": ".yarn/sdks/typescript/lib/tsserver.js",
+        "hash": "1301760797202983736"
+      },
+      {
+        "file": ".yarn/sdks/typescript/lib/tsserverlibrary.js",
+        "hash": "1451277444867543573"
+      },
+      {
+        "file": ".yarn/sdks/typescript/lib/typescript.js",
+        "hash": "2824640601725886217"
+      },
+      {
+        "file": ".yarn/sdks/typescript/package.json",
+        "hash": "1504261663124445115"
+      },
+      {
+        "file": ".yarnrc.yml",
+        "hash": "14805326207856421864"
+      },
+      {
+        "file": "README.md",
+        "hash": "3544688540613259404"
+      },
+      {
+        "file": "nx.json",
+        "hash": "1340119587380506500"
+      },
+      {
+        "file": "package.json",
+        "hash": "17233757066951147797"
+      },
+      {
+        "file": "tsconfig.base.json",
+        "hash": "11108362302138505867"
+      },
+      {
+        "file": "tsconfig.eslint.json",
+        "hash": "1169291880152018748"
+      },
+      {
+        "file": "yarn.lock",
+        "hash": "2007569867278321301"
+      }
+    ]
+  },
+  "externalNodesHash": "15191978165248248659"
+}

@@ -1,0 +1,59 @@
+
+[90m┌[39m  storybook v10.1.11
+(node:25884) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file:///Users/isong-a/Desktop/I/design-system/services/storybook/.storybook/main.js is not specified and it doesn't parse as CommonJS.
+Reparsing as ES module because module syntax was detected. This incurs a performance overhead.
+To eliminate this warning, add "type": "module" to /Users/isong-a/Desktop/I/design-system/services/storybook/package.json.
+(Use `node --trace-warnings ...` to show where the warning was created)
+[90m│[39m
+[34m●[39m  Starting...
+[90m│[39m
+[33m▲[39m  No story files found for the specified pattern: [34mstories/**/*.mdx[39m
+✘ [ERROR] Could not resolve "@storybook/manager-api"
+
+    ../../node_modules/storybook-addon-root-attributes/dist/manager.mjs:1:59:
+      1 │ ...types, useStorybookApi, useGlobals } from '@storybook/manager-api';
+        ╵                                              ~~~~~~~~~~~~~~~~~~~~~~~~
+
+  You can mark the path "@storybook/manager-api" as external to exclude it from the bundle, which will remove this error and leave the unresolved path in the bundle.
+
+✘ [ERROR] Could not resolve "@storybook/components"
+
+    ../../node_modules/storybook-addon-root-attributes/dist/manager.mjs:2:97:
+      2 │ ... TooltipLinkList, IconButton, Icons } from '@storybook/components';
+        ╵                                               ~~~~~~~~~~~~~~~~~~~~~~~
+
+  You can mark the path "@storybook/components" as external to exclude it from the bundle, which will remove this error and leave the unresolved path in the bundle.
+
+[90m│[39m
+[31m■[39m  [38;2;241;97;97mError: Build failed with 2 errors:
+[90m│[39m  ../../node_modules/storybook-addon-root-attributes/dist/manager.mjs:1:59:
+[90m│[39m  ERROR: Could not resolve "@storybook/manager-api"
+[90m│[39m  ../../node_modules/storybook-addon-root-attributes/dist/manager.mjs:2:97:
+[90m│[39m  ERROR: Could not resolve "@storybook/components"[39m
+[90m│[39m  at failureErrorWithLog
+[90m│[39m  (/Users/isong-a/Desktop/I/design-system/node_modules/storybook/node_modules/esbuild/lib/main.js:1467:15)
+[90m│[39m  at
+[90m│[39m  /Users/isong-a/Desktop/I/design-system/node_modules/storybook/node_modules/esbuild/lib/main.js:926:25
+[90m│[39m  at runOnEndCallbacks
+[90m│[39m  (/Users/isong-a/Desktop/I/design-system/node_modules/storybook/node_modules/esbuild/lib/main.js:1307:45)
+[90m│[39m  at buildResponseToResult
+[90m│[39m  (/Users/isong-a/Desktop/I/design-system/node_modules/storybook/node_modules/esbuild/lib/main.js:924:7)
+[90m│[39m  at
+[90m│[39m  /Users/isong-a/Desktop/I/design-system/node_modules/storybook/node_modules/esbuild/lib/main.js:951:16
+[90m│[39m  at responseCallbacks.<computed>
+[90m│[39m  (/Users/isong-a/Desktop/I/design-system/node_modules/storybook/node_modules/esbuild/lib/main.js:603:9)
+[90m│[39m  at handleIncomingPacket
+[90m│[39m  (/Users/isong-a/Desktop/I/design-system/node_modules/storybook/node_modules/esbuild/lib/main.js:658:12)
+[90m│[39m  at Socket.readFromStdout
+[90m│[39m  (/Users/isong-a/Desktop/I/design-system/node_modules/storybook/node_modules/esbuild/lib/main.js:581:7)
+[90m│[39m  at Socket.emit (node:events:519:28)
+[90m│[39m  at addChunk (node:internal/streams/readable:561:12)
+[90m│[39m
+[33m▲[39m  Broken build, fix the error above.
+[90m│[39m  You may need to refresh the browser.
+[90m│[39m
+[90m│[39m  Debug logs are written to:
+[90m│[39m  /Users/isong-a/Desktop/I/design-system/services/storybook/debug-storybook.log
+[90m│[39m
+[90m└[39m  Storybook exited with an error
+

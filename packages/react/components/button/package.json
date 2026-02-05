@@ -1,0 +1,43 @@
+{
+  "name": "@design-system/react-components-button",
+  "version": "0.0.1",
+  "type": "module",
+  "main": "dist/index.js",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js",
+      "require": "./dist/index.cjs"
+    },
+    "./style.css": "./dist/index.css"
+  },
+  "scripts": {
+    "build": "yarn clean && yarn build:js && yarn build:ts",
+    "build:js": "node build.js",
+    "build:ts": "yarn tsc --emitDeclarationOnly",
+    "clean": "rm -rf dist",
+    "dev": "yarn build:js --watch && yarn build:ts --watch"
+  },
+  "devDependencies": {
+    "@design-system/esbuild-config": "workspace:^",
+    "@design-system/themes": "workspace:^",
+    "@types/react": "^19.2.8",
+    "@types/react-dom": "^19.2.3",
+    "@vanilla-extract/css": "^1.18.0",
+    "@vanilla-extract/dynamic": "^2.1.5",
+    "@vanilla-extract/esbuild-plugin": "^2.3.21",
+    "@vanilla-extract/recipes": "^0.5.7",
+    "@vanilla-extract/sprinkles": "^1.6.5",
+    "react": "^19.2.3",
+    "react-dom": "^19.2.3",
+    "typescript": "^5.9.3"
+  },
+  "peerDependencies": {
+    "@design-system/themes": "workspace:^",
+    "react": "*"
+  },
+  "dependencies": {
+    "@design-system/react-hooks-button": "workspace:^",
+    "clsx": "^2.1.1"
+  }
+}

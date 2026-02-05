@@ -1,0 +1,54 @@
+{
+  "run": {
+    "command": "nx run-many --target=dev --projects=@design-system/react-hooks-*,@design-system/react-components-*",
+    "startTime": "2026-01-31T10:44:42.373Z",
+    "endTime": "2026-02-05T11:57:48.074Z",
+    "inner": false
+  },
+  "tasks": [
+    {
+      "taskId": "@design-system/react-hooks-toggle:dev",
+      "target": "dev",
+      "projectName": "@design-system/react-hooks-toggle",
+      "hash": "13663611696822596270",
+      "startTime": "2026-01-31T10:44:42.425Z",
+      "endTime": "2026-01-31T11:46:44.933Z",
+      "params": "",
+      "cacheStatus": "cache-miss",
+      "status": 0
+    },
+    {
+      "taskId": "@design-system/react-hooks-button:dev",
+      "target": "dev",
+      "projectName": "@design-system/react-hooks-button",
+      "hash": "9529208443252221911",
+      "startTime": "2026-01-31T10:44:42.425Z",
+      "endTime": "2026-01-31T11:46:45.391Z",
+      "params": "",
+      "cacheStatus": "cache-miss",
+      "status": 0
+    },
+    {
+      "taskId": "@design-system/react-components-button:dev",
+      "target": "dev",
+      "projectName": "@design-system/react-components-button",
+      "hash": "1863295822190792449",
+      "startTime": "2026-01-31T10:44:42.425Z",
+      "endTime": "2026-01-31T11:46:45.641Z",
+      "params": "",
+      "cacheStatus": "cache-miss",
+      "status": 0
+    },
+    {
+      "taskId": "@design-system/react-components-layout:dev",
+      "target": "dev",
+      "projectName": "@design-system/react-components-layout",
+      "hash": "1899435824181883799",
+      "startTime": "2026-01-31T11:46:45.099Z",
+      "endTime": "2026-02-05T11:57:47.998Z",
+      "params": "",
+      "cacheStatus": "cache-miss",
+      "status": 0
+    }
+  ]
+}

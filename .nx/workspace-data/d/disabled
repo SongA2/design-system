@@ -1,0 +1,26 @@
+Daemon process terminated and closed the connection
+
+Messages from the log:
+[NX v22.3.3 Daemon Server] - 2026-01-11T15:32:37.932Z - Received raw message of length 32
+[NX v22.3.3 Daemon Server] - 2026-01-11T15:32:37.932Z - Received json message of type REQUEST_PROJECT_GRAPH
+[NX v22.3.3 Daemon Server] - 2026-01-11T15:32:37.932Z - [REQUEST]: Client Request for Project Graph Received
+[NX v22.3.3 Daemon Server] - 2026-01-11T15:32:37.936Z - Time taken for 'loadSpecifiedNxPlugins' 1.3735420000000147ms
+[NX v22.3.3 Daemon Server] - 2026-01-11T15:32:37.936Z - [WATCHER]: Processing file changes in outputs
+[NX v22.3.3 Daemon Server] - 2026-01-11T15:32:38.009Z - [WATCHER]: packages/themes/tsconfig.json was modified
+[NX v22.3.3 Daemon Server] - 2026-01-11T15:32:38.012Z - [SYNC]: clearing sync generators cache due to file changes
+[NX v22.3.3 Daemon Server] - 2026-01-11T15:32:38.012Z - [WATCHER]: Processing file changes in outputs
+Time for 'plugin worker 80898 code loading' 2.1890829999999966
+Time for 'plugin worker 80897 code loading' 2.0069170000000014
+Time for 'plugin worker 80896 code loading' 3.280208000000002
+[NX v22.3.3 Daemon Server] - 2026-01-11T15:32:38.177Z - Started listening on: /private/var/folders/5v/r4zkkyhn7w18y_dtpc765ykc0000gn/T/9c20fea5ccbb544cb45b/d.sock
+[NX v22.3.3 Daemon Server] - 2026-01-11T15:32:38.177Z - [WATCHER]: Subscribed to changes within: /Users/isong-a/Desktop/I/design-system (native)
+[NX v22.3.3 Daemon Server] - 2026-01-11T15:32:38.178Z - [NX-CONSOLE]: Pulling latest Nx (latest) to check console status...
+[NX v22.3.3 Daemon Server] - 2026-01-11T15:32:38.178Z - Time taken for 'Load Nx Plugin: /Users/isong-a/Desktop/I/design-system/.yarn/unplugged/nx-virtual-71008b1294/node_modules/nx/src/plugins/project-json/build-nodes/project-json' 243.455125ms
+[NX v22.3.3 Daemon Server] - 2026-01-11T15:32:38.182Z - Time taken for 'Load Nx Plugin: /Users/isong-a/Desktop/I/design-system/.yarn/unplugged/nx-virtual-71008b1294/node_modules/nx/src/plugins/package-json' 248.34791600000003ms
+[NX v22.3.3 Daemon Server] - 2026-01-11T15:32:38.186Z - [WATCHER]: Stopping the watcher for /Users/isong-a/Desktop/I/design-system (sources)
+[NX v22.3.3 Daemon Server] - 2026-01-11T15:32:38.186Z - Closed a connection. Number of open connections: 0
+[NX v22.3.3 Daemon Server] - 2026-01-11T15:32:38.186Z - [WATCHER]: Stopping the watcher for /Users/isong-a/Desktop/I/design-system (outputs)
+
+
+
+More information: /Users/isong-a/Desktop/I/design-system/.nx/workspace-data/d/daemon.log
